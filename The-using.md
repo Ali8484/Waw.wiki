@@ -1,0 +1,1 @@
+You Can use this App. as live online TV broadcast through mobile on android platform
